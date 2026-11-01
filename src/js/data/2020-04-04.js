@@ -330,7 +330,7 @@ dataSet[dataSetVersion].characterData = [
     },
     {
         "name": "Tanimoto Ami",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/3/36/Portal_Tanimoto_Ami.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/3/36/Portal_Tanimoto_Ami.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
@@ -351,14 +351,14 @@ dataSet[dataSetVersion].characterData = [
     },
     {
         "name": "Ono Mizuho",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/6/63/Portal_Ono_Mizuho.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/6/63/Portal_Ono_Mizuho.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
     },
     {
         "name": "Onoda Saori",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/d/d0/Portal_Onoda_Saori.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/d/d0/Portal_Onoda_Saori.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
@@ -372,7 +372,7 @@ dataSet[dataSetVersion].characterData = [
     },
 	    {
         "name": "Kasai Yuumi",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a4/Portal_Kasai_Yuumi.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a4/Portal_Kasai_Yuumi.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
@@ -388,7 +388,7 @@ dataSet[dataSetVersion].characterData = [
     },
     {
         "name": "Fukuda Marine",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/d/d8/Portal_Fukuda_Marine.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/d/d8/Portal_Fukuda_Marine.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
@@ -396,35 +396,35 @@ dataSet[dataSetVersion].characterData = [
     },
 	    {
         "name": "Yofu Runo",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a5/Portal_Yofu_Runo.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a5/Portal_Yofu_Runo.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
     },
 	    {
         "name": "Ishii Mihane",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/1/12/Portal_Ishii_Mihane.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/1/12/Portal_Ishii_Mihane.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
     },
 	    {
         "name": "Murata Yuu",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/7/73/Portal_Murata_Yuu.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/7/73/Portal_Murata_Yuu.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
     },
 		    {
         "name": "Doi Fuka",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/f/fe/Portal_Doi_Fuka.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/f/fe/Portal_Doi_Fuka.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
     },
 				        {
         "name": "Nishimura Itsuki",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/3/3a/Portal_Nishimura_Itsuki.jpg?1"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/3/3a/Portal_Nishimura_Itsuki.jpg?2"
         , opts: {
             subkeyaki: ["tf"]
         }
@@ -1322,7 +1322,7 @@ dataSet[dataSetVersion].characterData = [
         "name": "Makino Maria",
         "img": "https://static.wikia.nocookie.net/helloproject/images/2/26/MakinoMaria-June2026.jpg"
         , opts: {
-            subkeyaki: ["mmog"]
+            subkeyaki: ["mmog", "MLine"]
         }
     },
 	    {
