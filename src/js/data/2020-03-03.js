@@ -2383,6 +2383,20 @@ dataSet[dataSetVersion].characterData = [
         "opts": {
             subkeyaki: ["26single"]
         }
+    },
+												{
+        "name": "Shoushisenban (2026)",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/9/91/Shoushisenban-la.jpg",
+        "opts": {
+            subkeyaki: ["26single"]
+        }
+    },
+												{
+        "name": "Shouri no Sentaku (2026)",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a0/Shoushisenban-rb.jpg",
+        "opts": {
+            subkeyaki: ["26single"]
+        }
     }
 	
     ];
