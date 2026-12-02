@@ -177,6 +177,20 @@ dataSet[dataSetVersion].characterData = [
             subkeyaki: ["angerme"]
         }
     },
+			        {
+        "name": "吉田光里",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/f/f3/Portal_Yoshida_Hikari.jpg?2"
+        , opts: {
+            subkeyaki: ["angerme"]
+        }
+    },
+			 {
+        "name": "坂本葵花",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/7/79/Portal_Sakamoto_Aoi.jpg?2"
+        , opts: {
+            subkeyaki: ["angerme"]
+        }
+    },
     //Juice=Juice
     {
         "name": "金澤朋子",
@@ -682,25 +696,9 @@ dataSet[dataSetVersion].characterData = [
 
    
 
-	
-
-			        {
-        "name": "吉田光里",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/f/f3/Portal_Yoshida_Hikari.jpg?2"
-        , opts: {
-            subkeyaki: ["kss"]
-        }
-    },
 			        {
         "name": "服部琉愛",
         "img": "https://static.wikia.nocookie.net/helloproject/images/5/5d/Portal_Hattori_Rua.jpg?2"
-        , opts: {
-            subkeyaki: ["kss"]
-        }
-    },
-		 {
-        "name": "坂本葵花",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/7/79/Portal_Sakamoto_Aoi.jpg?2"
         , opts: {
             subkeyaki: ["kss"]
         }
