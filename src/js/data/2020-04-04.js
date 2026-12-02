@@ -177,6 +177,20 @@ dataSet[dataSetVersion].characterData = [
             subkeyaki: ["angerme"]
         }
     },
+			        {
+        "name": "Yoshida Hikari",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/f/f3/Portal_Yoshida_Hikari.jpg?2"
+        , opts: {
+            subkeyaki: ["angerme"]
+        }
+    },
+			 {
+        "name": "Sakamoto Aoi",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/7/79/Portal_Sakamoto_Aoi.jpg?2"
+        , opts: {
+            subkeyaki: ["angerme"]
+        }
+    },
     //Juice=Juice
     {
         "name": "Kanazawa Tomoko",
@@ -682,25 +696,9 @@ dataSet[dataSetVersion].characterData = [
 
    
 
-
-
-			        {
-        "name": "Yoshida Hikari",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/f/f3/Portal_Yoshida_Hikari.jpg?2"
-        , opts: {
-            subkeyaki: ["kss"]
-        }
-    },
 			        {
         "name": "Hattori Rua",
         "img": "https://static.wikia.nocookie.net/helloproject/images/5/5d/Portal_Hattori_Rua.jpg?2"
-        , opts: {
-            subkeyaki: ["kss"]
-        }
-    },
-		 {
-        "name": "Sakamoto Aoi",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/7/79/Portal_Sakamoto_Aoi.jpg?2"
         , opts: {
             subkeyaki: ["kss"]
         }
