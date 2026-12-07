@@ -2397,6 +2397,13 @@ dataSet[dataSetVersion].characterData = [
         "opts": {
             subkeyaki: ["26single"]
         }
+    },
+													{
+        "name": "Karei Naru Revenger (2026)",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/e/e7/KareiNaruRevenger-R.jpg",
+        "opts": {
+            subkeyaki: ["26single"]
+        }
     }
 	
     ];
