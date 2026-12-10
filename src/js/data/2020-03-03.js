@@ -2343,7 +2343,7 @@ dataSet[dataSetVersion].characterData = [
         }
     },
 								{
-        "name": "Nimmin Friends (2026)",
+        "name": "Ninmin Friends (2026)",
         "img": "https://static.wikia.nocookie.net/helloproject/images/2/2d/NinminFriendsCover.jpg",
         "opts": {
             subkeyaki: ["26single"]
