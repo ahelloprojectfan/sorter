@@ -4,15 +4,8 @@ dataSet[dataSetVersion] = {};
 
 dataSet[dataSetVersion].characterData = [
 
-    
 
-    {
-        "name": "小田さくら",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/9/90/Portal_Oda_Sakura.jpg?3"
-        , opts: {
-            subkeyaki: ["mm"]
-        }
-    },
+	
     {
         "name": "野中美希",
         "img": "https://static.wikia.nocookie.net/helloproject/images/d/d6/Portal_Nonaka_Miki.jpg?3"
@@ -1305,6 +1298,14 @@ dataSet[dataSetVersion].characterData = [
     {
         "name": "工藤遥",
         "img": "https://static.wikia.nocookie.net/helloproject/images/2/25/KudoHaruka-Oct2024.jpg"
+        , opts: {
+            subkeyaki: ["mmog"]
+        }
+    },
+
+    {
+        "name": "小田さくら",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/9/90/Portal_Oda_Sakura.jpg?3"
         , opts: {
             subkeyaki: ["mmog"]
         }
