@@ -7,13 +7,6 @@ dataSet[dataSetVersion].characterData = [
    
 	
     {
-        "name": "Oda Sakura",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/9/90/Portal_Oda_Sakura.jpg?3"
-        , opts: {
-            subkeyaki: ["mm"]
-        }
-    },
-    {
         "name": "Nonaka Miki",
         "img": "https://static.wikia.nocookie.net/helloproject/images/d/d6/Portal_Nonaka_Miki.jpg?3"
         , opts: {
@@ -1305,6 +1298,13 @@ dataSet[dataSetVersion].characterData = [
     {
         "name": "Kudo Haruka",
         "img": "https://static.wikia.nocookie.net/helloproject/images/2/25/KudoHaruka-Oct2024.jpg"
+        , opts: {
+            subkeyaki: ["mmog"]
+        }
+    },
+	    {
+        "name": "Oda Sakura",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/9/90/Portal_Oda_Sakura.jpg?3"
         , opts: {
             subkeyaki: ["mmog"]
         }
