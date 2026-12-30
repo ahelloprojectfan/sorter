@@ -8,70 +8,70 @@ dataSet[dataSetVersion].characterData = [
 	
     {
         "name": "Nonaka Miki",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/d/d6/Portal_Nonaka_Miki.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/d/d6/Portal_Nonaka_Miki.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
     {
         "name": "Okamura Homare",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/a/ac/Portal_Okamura_Homare.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/a/ac/Portal_Okamura_Homare.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
     {
         "name": "Yamazaki Mei",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/1/16/Portal_Yamazaki_Mei.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/1/16/Portal_Yamazaki_Mei.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
 	{
         "name": "Sakurai Rio",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a5/Portal_Sakurai_Rio.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a5/Portal_Sakurai_Rio.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
     	    {
         "name": "Inoue Haruka",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/0/01/Portal_Inoue_Haruka.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/0/01/Portal_Inoue_Haruka.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
 	    {
         "name": "Yumigeta Ako",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/4/40/Portal_Yumigeta_Ako.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/4/40/Portal_Yumigeta_Ako.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
 				        {
         "name": "Sugihara Meisa",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/2/2b/Portal_Sugihara_Meisa.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/2/2b/Portal_Sugihara_Meisa.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
 				 {
         "name": "Yasuda Miyu",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a4/Portal_Yasuda_Miyu.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/a/a4/Portal_Yasuda_Miyu.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
 			 {
         "name": "Suzuki Moa",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/b/b3/Portal_Suzuki_Moa.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/b/b3/Portal_Suzuki_Moa.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
     },
 			 {
         "name": "Ishikawa Hanano",
-        "img": "https://static.wikia.nocookie.net/helloproject/images/8/8d/Portal_Ishikawa_Hanano.jpg?3"
+        "img": "https://static.wikia.nocookie.net/helloproject/images/8/8d/Portal_Ishikawa_Hanano.jpg?4"
         , opts: {
             subkeyaki: ["mm"]
         }
