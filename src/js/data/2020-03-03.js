@@ -2404,6 +2404,13 @@ dataSet[dataSetVersion].characterData = [
         "opts": {
             subkeyaki: ["26single"]
         }
+    },
+														{
+        "name": "Goal ~Ashita wa Acchi da yo~ (26/27) (2026)",
+        "img": "https://static.wikia.nocookie.net/helloproject/images/c/ce/GoalAshitawaAcchidayo2627-r.jpg",
+        "opts": {
+            subkeyaki: ["26single"]
+        }
     }
 	
     ];
